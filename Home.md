@@ -12,6 +12,7 @@ VIET
 Venus
 * Refactor project to mars
 * create angular client to list users
+* add security, cache
 
 jshop
 * Delete project, once mars is up and running
@@ -27,3 +28,8 @@ shop
 
 shadi
 sql script update
+
+setup-vm
+git ssh
+install validation script
+

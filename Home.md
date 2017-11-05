@@ -27,9 +27,9 @@ shop
 * create update script for bootstap
 
 shadi
-sql script update
+* sql script update
 
 setup-vm
-git ssh
-install validation script
+* git ssh
+* install validation script
 
